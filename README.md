@@ -4,13 +4,13 @@ This repository contains the R code used for the single-cell RNA-seq and Xenium 
 
 ## Scripts
 
-- `01_scRNAseq_analysis.R`  
+- `01_scRNAseq.R`  
   Contains the scRNA-seq data processing, clustering, annotation, differential expression analyses, and visualizations.
 
-- `02_Xenium_analysis.R`  
+- `02_Xenium.R`  
   Contains the Xenium data processing, clustering, spatial analyses, differential expression analyses, Wald test and visualizations.
 
-- `03_Integrated_scRNAseq_Xenium_analysis.R`  
+- `03_NMF_and_ProjectR.R`  
   Contains non-negative matrix factorization, analyses comparing and integrating findings from the scRNA-seq and Xenium datasets via ProjectR.
 
 ## Data availability
