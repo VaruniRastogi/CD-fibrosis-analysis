@@ -1,4 +1,4 @@
-# Crohn’s Disease Fibrosis Transcriptomic Analysis
+# GREM1+ Cells Underlie Crohn’s Strictures - Transcriptomic Analysis
 
 This repository contains the R code used for the single-cell RNA-seq and Xenium spatial transcriptomic analyses performed in our study 'Layer-Resolved Spatial Profiling Identifies the Muscularis Submucosae and GREM1+ Origins of Crohn’s Disease Strictures'.
 
